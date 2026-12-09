@@ -4,7 +4,7 @@ Acá se publica la app del club para Android. El código no está acá: este rep
 
 ## Cómo instalarla
 
-1. Desde el celular, abrí la [última versión](https://github.com/R3ishin/15-DE-NOVIEMBRE-APK/releases/latest) y tocá el archivo `.apk`.
+1. Desde el celular tocá este enlace y se baja la app: **https://github.com/R3ishin/15-DE-NOVIEMBRE-APK/releases/latest/download/15-de-noviembre.apk**
 2. Android avisa que la app no viene de Play Store: tocá **Configuración**, permití instalar desde el navegador y volvé.
 3. Tocá **Instalar**, abrí la app y entrá con Google o con tu mail.
 
